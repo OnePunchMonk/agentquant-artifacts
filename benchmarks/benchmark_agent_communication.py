@@ -9,7 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from src.agent.communication import ActionState, decision, decode, encode  # noqa: E402
+from experimental.communication import ActionState, decision, decode, encode  # noqa: E402
 
 
 def trajectories() -> list[ActionState]:
@@ -43,7 +43,7 @@ def _wire_bytes(messages: list[str | bytes]) -> int:
 
 
 def run(repetitions: int = 1000, encoding: str | None = None, model: str | None = None) -> dict:
-    from src.agent.communication_methods import DeltaCodec
+    from experimental.communication_methods import DeltaCodec
 
     expected = trajectories()
     rows = []
@@ -80,7 +80,7 @@ def run(repetitions: int = 1000, encoding: str | None = None, model: str | None 
             llm_payloads = [encode(x, "english") for x in recovered]
             t0 = time.perf_counter()
             if name == "delta":
-                from src.agent.communication_methods import DeltaCodec
+                from experimental.communication_methods import DeltaCodec
                 for _ in range(repetitions):
                     replay_codec = DeltaCodec(checkpoint_interval=3)
                     for message in frames:
@@ -110,7 +110,7 @@ def run(repetitions: int = 1000, encoding: str | None = None, model: str | None 
 
 
 def _delta_frames(states):
-    from src.agent.communication_methods import DeltaCodec
+    from experimental.communication_methods import DeltaCodec
     sender = DeltaCodec(checkpoint_interval=3)
     frames = [sender.encode(s) for s in states]
     receiver = DeltaCodec(checkpoint_interval=3)
@@ -118,7 +118,7 @@ def _delta_frames(states):
 
 
 def _reference_frames(states):
-    from src.agent.communication_methods import ReferenceCodec
+    from experimental.communication_methods import ReferenceCodec
     evidence = {ref: {"source": ref, "content": f"fixture evidence for {ref}"}
                 for state in states for ref in state.source_refs}
     codec = ReferenceCodec(evidence=evidence)
@@ -129,7 +129,7 @@ def _reference_frames(states):
 
 
 def _binary_frames(states):
-    from src.agent.communication_methods import BinaryCodec
+    from experimental.communication_methods import BinaryCodec
     codec = BinaryCodec()
     frames = [codec.encode(s) for s in states]
     return frames, lambda m: codec.decode(m)
@@ -138,7 +138,7 @@ def _binary_frames(states):
 def _recovery(name, expected, frames, _decoder, kind):
     if name in {"no_communication", "english", "pact", "symbolic", "binary", "reference"}:
         return "not applicable (independent self-contained messages)" if name != "no_communication" else "no receiver state"
-    from src.agent.communication_methods import DeltaCodec
+    from experimental.communication_methods import DeltaCodec
     codec = DeltaCodec(checkpoint_interval=3)
     indexes = list(range(len(frames)))
     if kind == "drop":

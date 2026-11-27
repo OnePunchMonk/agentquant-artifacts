@@ -17,7 +17,7 @@ DEFAULT_FIXTURE = ROOT / "results" / "tool_communication_fixture.json"
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from src.agent.communication import ActionState  # noqa: E402
+from experimental.communication import ActionState  # noqa: E402
 from src.agent.sidecar_tools import (  # noqa: E402
     AssistantTool,
     SidecarToolRegistry,
@@ -25,10 +25,10 @@ from src.agent.sidecar_tools import (  # noqa: E402
     ToolRequest,
     ToolResult,
 )
-from src.agent.tool_refinement import VerificationResult, refine_tool_request  # noqa: E402
+from experimental.tool_refinement import VerificationResult, refine_tool_request  # noqa: E402
 
 try:
-    from src.agent.compact_tool_protocol import (  # noqa: E402
+    from experimental.compact_tool_protocol import (  # noqa: E402
         FrozenValueDictionary,
         decode_decision,
         decode_tool_request,

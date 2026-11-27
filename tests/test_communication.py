@@ -3,8 +3,8 @@ import json
 import pytest
 
 from benchmarks.benchmark_agent_communication import run, trajectories
-from src.agent.communication import ActionState, decision, decode, encode
-from src.agent.communication_methods import BinaryCodec, DeltaCodec, ReferenceCodec
+from experimental.communication import ActionState, decision, decode, encode
+from experimental.communication_methods import BinaryCodec, DeltaCodec, ReferenceCodec
 
 
 @pytest.mark.parametrize("fmt", ["english", "pact", "symbolic"])

@@ -2,7 +2,7 @@ import importlib.util
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SPEC = importlib.util.spec_from_file_location("assistant_tool_benchmark", ROOT / "scripts" / "benchmark_assistant_tools.py")
+SPEC = importlib.util.spec_from_file_location("assistant_tool_benchmark", ROOT / "benchmarks" / "benchmark_assistant_tools.py")
 benchmark = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(benchmark)
 

@@ -14,6 +14,7 @@ The code, tests, CI and the result files that CI checks stay in that repo. This 
 | `gate/` | Architecture diagram for the `gate/` promotion package. |
 | `tests/` | Tests for the dashboard code in `app/`. |
 | `app/` | The Streamlit dashboard, moved from `src/app` (see `app/README.md`). |
+| `experimental/` | Experiment-only modules moved out of `src/agent` (communication codecs, compact tool protocol, tool and proposal refinement, benchmark sidecar, evolution regularizer). Imported as `experimental.*`. |
 | `benchmarks/` | Benchmark, harness-evolution and export scripts (moved from AgentQuant `scripts/`). Run against an installed `agentquant`; outputs go to `results/`. |
 | `results/` | Benchmark outputs. |
 | `harnesskit_spec/` | The harnesskit spec (`harness.yaml`, system prompt) for the AgentQuant harness. |

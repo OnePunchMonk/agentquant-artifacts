@@ -10,7 +10,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from src.agent.proposal_refinement import refine_proposals
+from experimental.proposal_refinement import refine_proposals
 
 
 def propose(center: float, scale: float, rng: random.Random, count: int) -> list[float]:

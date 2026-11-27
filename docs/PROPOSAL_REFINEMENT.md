@@ -1,6 +1,6 @@
 # Proposal refinement experiment
 
-`src.agent.proposal_refinement.refine_proposals` is a small, generic search
+`experimental.proposal_refinement.refine_proposals` is a small, generic search
 experiment. The “diffusion-inspired” name refers only to its coarse-to-fine
 shrinking proposal scale. It is not a diffusion model or sampler. Evaluation
 and candidate generation are injected by the caller, so the module has no

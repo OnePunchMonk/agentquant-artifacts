@@ -1,6 +1,6 @@
 # Development failure benchmark sidecar
 
-`src.agent.benchmark_sidecar` turns metadata from development runs into a
+`experimental.benchmark_sidecar` turns metadata from development runs into a
 reviewable proposal for the next immutable benchmark manifest. It complements
 `benchmark_suite.py`: the base suite remains the versioned anchor and the
 sidecar only appends proposed challenge episodes.
@@ -28,7 +28,7 @@ new trusted anchor. This keeps mined examples from silently changing the
 benchmark used for comparisons.
 
 ```python
-from src.agent.benchmark_sidecar import DevFailure, propose_next_suite
+from experimental.benchmark_sidecar import DevFailure, propose_next_suite
 
 proposal = propose_next_suite(anchor_suite, dev_failure_records,
                               max_additions=8, min_difficulty=2)
