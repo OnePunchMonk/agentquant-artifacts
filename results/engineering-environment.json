@@ -1,0 +1,15 @@
+{
+  "main_revision": "4384953c0a2efbd4511ec7a439ec269a5fa6b2d1",
+  "hardware": "Apple M5 Pro",
+  "cores": 15,
+  "ram_gb_decimal": 24,
+  "os": "macOS 26.5.2",
+  "python": "3.12.13 (main, Jun  2 2026, 22:42:28) [Clang 22.1.3 ]",
+  "clock": "time.perf_counter",
+  "seeded_mock_data": true,
+  "real_api_calls": 0,
+  "network_policy": "offline mode, stripped provider credentials, mock planner; scripts now additionally block socket.connect with audit hook",
+  "measurement_started_unix": 1795804850,
+  "measurement_finished_unix": 1795805316,
+  "notes": "Some benchmarks overlapped; run-state and databases temporary; memory benchmark reports Darwin ru_maxrss bytes."
+}

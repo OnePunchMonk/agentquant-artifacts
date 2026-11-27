@@ -1,0 +1,119 @@
+{
+  "point_in_time": {
+    "queries": 1000,
+    "visible_rows_checked": 121549,
+    "leaks": 2091,
+    "leak_rate": 0.017202938732527623,
+    "queries_with_leaks": 949,
+    "query_leak_rate": 0.949,
+    "partial_oos_fraction": 0.1,
+    "partial_record_leaks": 2091,
+    "complete_record_leaks": 0,
+    "duration_s": 1.4431448329996783,
+    "scope": "visible_trials market time, all OOS fields checked against original OOS end; includes 10% partial records with missing OOS Sharpe; no knowledge-time guarantee"
+  },
+  "graph_retrieval": {
+    "k_nodes": 10,
+    "returned_nodes": 10,
+    "unique_evidence_trials": 3,
+    "relevant_evidence_trials": 3,
+    "trial_evidence_precision": 1.0,
+    "trial_evidence_recall": 0.15,
+    "note": "node retrieval; evidence-trial set is not conventional trial precision@k; graph uses categorical label not regime vector"
+  },
+  "regime_beliefs": {
+    "k": 10,
+    "precision_at_k": 1.0,
+    "recall_at_k": 0.5,
+    "returned": [
+      "t17",
+      "t5",
+      "t15",
+      "t2",
+      "t4",
+      "t13",
+      "t6",
+      "t8",
+      "t9",
+      "t19"
+    ]
+  },
+  "belief_deflation": [
+    {
+      "n_configs": 10,
+      "good_rank_by_shrunk": 1,
+      "good_shrunk": -0.16018606626019272,
+      "good_deflation": 1.5703721325203854,
+      "fraction_noise_below_good": 1.0
+    },
+    {
+      "n_configs": 100,
+      "good_rank_by_shrunk": 1,
+      "good_shrunk": -0.4854207838915443,
+      "good_deflation": 2.2208415677830886,
+      "fraction_noise_below_good": 1.0
+    },
+    {
+      "n_configs": 1000,
+      "good_rank_by_shrunk": 2,
+      "good_shrunk": -0.7349821601577966,
+      "good_deflation": 2.719964320315593,
+      "fraction_noise_below_good": 0.998998998998999
+    }
+  ],
+  "tamper": {
+    "flips": 200,
+    "detected": 200,
+    "rate": 1.0,
+    "undetected_offsets": [],
+    "method": "single bit xor 1 at random distinct byte offsets, trusted head and count; Unicode decoding errors counted detected"
+  },
+  "gate": {
+    "null": {
+      "n": 50,
+      "delta": 0,
+      "metric": "score",
+      "n_obs": 252,
+      "outcomes": {
+        "reject": 49,
+        "promote": 1
+      },
+      "promotion_rate": 0.02,
+      "elapsed_s": 0.6347198749972449
+    },
+    "edge": {
+      "n": 50,
+      "delta": 1.2,
+      "metric": "score",
+      "n_obs": 252,
+      "outcomes": {
+        "promote": 50
+      },
+      "promotion_rate": 1.0,
+      "elapsed_s": 0.6286063340012333
+    },
+    "null_sharpe": {
+      "n": 50,
+      "delta": 0,
+      "metric": "validation_sharpe",
+      "n_obs": 252,
+      "outcomes": {
+        "reject": 50
+      },
+      "promotion_rate": 0.0,
+      "elapsed_s": 0.6315153750001627
+    },
+    "edge_sharpe": {
+      "n": 50,
+      "delta": 1.2,
+      "metric": "validation_sharpe",
+      "n_obs": 252,
+      "outcomes": {
+        "promote": 49,
+        "reject": 1
+      },
+      "promotion_rate": 0.98,
+      "elapsed_s": 0.6351737080003659
+    }
+  }
+}

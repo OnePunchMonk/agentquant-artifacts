@@ -1,0 +1,307 @@
+{
+  "assumptions": {
+    "ASSUMED_input_dollars_per_million": 2.0,
+    "ASSUMED_output_dollars_per_million": 8.0
+  },
+  "description": "one mock LLM call per iteration; 5 evaluated trials per iteration; 4 characters/token is illustrative and not a tokenizer; cost of history is incremental and must not be added if already included in input token counts",
+  "attempt_history": [
+    {
+      "attempts": 1,
+      "policy": "recent",
+      "history_chars": 130,
+      "estimated_history_tokens_4_chars_per_token": 32.5,
+      "format_timing": {
+        "n": 10,
+        "median_ms": 0.0005630008672596887,
+        "p95_ms": 0.00112499765236862,
+        "min_ms": 0.0004579997039400041,
+        "max_ms": 0.00112499765236862,
+        "samples_ms": [
+          0.00112499765236862,
+          0.0009160030458588153,
+          0.000667001586407423,
+          0.0006249974831007421,
+          0.0005840010999236256,
+          0.0005420006345957518,
+          0.0005000001692678779,
+          0.0004579997039400041,
+          0.0004579997039400041,
+          0.0004579997039400041
+        ]
+      }
+    },
+    {
+      "attempts": 1,
+      "policy": "folding",
+      "history_chars": 418,
+      "estimated_history_tokens_4_chars_per_token": 104.5,
+      "format_timing": {
+        "n": 10,
+        "median_ms": 0.0020625011529773474,
+        "p95_ms": 0.0040000013541430235,
+        "min_ms": 0.0019170001905877143,
+        "max_ms": 0.0040000013541430235,
+        "samples_ms": [
+          0.0040000013541430235,
+          0.002625001798151061,
+          0.0022079984773881733,
+          0.002083001163555309,
+          0.001958000211743638,
+          0.002083001163555309,
+          0.0020420011423993856,
+          0.0019170001905877143,
+          0.001958000211743638,
+          0.0020410006982274354
+        ]
+      }
+    },
+    {
+      "attempts": 10,
+      "policy": "recent",
+      "history_chars": 689,
+      "estimated_history_tokens_4_chars_per_token": 172.25,
+      "format_timing": {
+        "n": 10,
+        "median_ms": 0.002999999196617864,
+        "p95_ms": 0.003291999746579677,
+        "min_ms": 0.002916996891144663,
+        "max_ms": 0.003291999746579677,
+        "samples_ms": [
+          0.003291999746579677,
+          0.0032080024539027363,
+          0.0029999973776284605,
+          0.0030840019462630153,
+          0.002958997356472537,
+          0.0030000010156072676,
+          0.002958000550279394,
+          0.00291700052912347,
+          0.002916996891144663,
+          0.003125001967418939
+        ]
+      }
+    },
+    {
+      "attempts": 10,
+      "policy": "folding",
+      "history_chars": 1789,
+      "estimated_history_tokens_4_chars_per_token": 447.25,
+      "format_timing": {
+        "n": 10,
+        "median_ms": 0.009166500603896566,
+        "p95_ms": 0.009916999260894954,
+        "min_ms": 0.008958999387687072,
+        "max_ms": 0.009916999260894954,
+        "samples_ms": [
+          0.009916999260894954,
+          0.00945899955695495,
+          0.009209001291310415,
+          0.009209001291310415,
+          0.009082999895326793,
+          0.008958999387687072,
+          0.009082999895326793,
+          0.009125000360654667,
+          0.00912499672267586,
+          0.009208000847138464
+        ]
+      }
+    },
+    {
+      "attempts": 25,
+      "policy": "recent",
+      "history_chars": 698,
+      "estimated_history_tokens_4_chars_per_token": 174.5,
+      "format_timing": {
+        "n": 10,
+        "median_ms": 0.00291700052912347,
+        "p95_ms": 0.0030420014809351414,
+        "min_ms": 0.002749999111983925,
+        "max_ms": 0.0030420014809351414,
+        "samples_ms": [
+          0.00291700052912347,
+          0.002958000550279394,
+          0.002958000550279394,
+          0.00291700052912347,
+          0.0029579969123005867,
+          0.0030420014809351414,
+          0.002791999577311799,
+          0.002749999111983925,
+          0.002749999111983925,
+          0.0028329995984677225
+        ]
+      }
+    },
+    {
+      "attempts": 25,
+      "policy": "folding",
+      "history_chars": 2886,
+      "estimated_history_tokens_4_chars_per_token": 721.5,
+      "format_timing": {
+        "n": 10,
+        "median_ms": 0.0167500002135057,
+        "p95_ms": 0.01733399767545052,
+        "min_ms": 0.016417001461377367,
+        "max_ms": 0.01733399767545052,
+        "samples_ms": [
+          0.01733399767545052,
+          0.01687500116531737,
+          0.01695800165180117,
+          0.016833000699989498,
+          0.016666999727021903,
+          0.01695800165180117,
+          0.016666999727021903,
+          0.01654199877521023,
+          0.016499998309882358,
+          0.016417001461377367
+        ]
+      }
+    },
+    {
+      "attempts": 50,
+      "policy": "recent",
+      "history_chars": 698,
+      "estimated_history_tokens_4_chars_per_token": 174.5,
+      "format_timing": {
+        "n": 10,
+        "median_ms": 0.0027290025172987953,
+        "p95_ms": 0.0028329995984677225,
+        "min_ms": 0.0026659981813281775,
+        "max_ms": 0.0028329995984677225,
+        "samples_ms": [
+          0.0028329995984677225,
+          0.0027909991331398487,
+          0.002791999577311799,
+          0.0027909991331398487,
+          0.002750002749962732,
+          0.0027080022846348584,
+          0.0027079986466560513,
+          0.0026659981813281775,
+          0.0026670022634789348,
+          0.0027079986466560513
+        ]
+      }
+    },
+    {
+      "attempts": 50,
+      "policy": "folding",
+      "history_chars": 4711,
+      "estimated_history_tokens_4_chars_per_token": 1177.75,
+      "format_timing": {
+        "n": 10,
+        "median_ms": 0.028895499781356193,
+        "p95_ms": 0.030125000193947926,
+        "min_ms": 0.02858299922081642,
+        "max_ms": 0.030125000193947926,
+        "samples_ms": [
+          0.030125000193947926,
+          0.02891599797294475,
+          0.02925000080722384,
+          0.028957998438272625,
+          0.028875001589767635,
+          0.02858299922081642,
+          0.028624999686144292,
+          0.028667000151472166,
+          0.02879099702113308,
+          0.02891700205509551
+        ]
+      }
+    },
+    {
+      "attempts": 100,
+      "policy": "recent",
+      "history_chars": 709,
+      "estimated_history_tokens_4_chars_per_token": 177.25,
+      "format_timing": {
+        "n": 10,
+        "median_ms": 0.0028334998205536976,
+        "p95_ms": 0.0032089992600958794,
+        "min_ms": 0.002791999577311799,
+        "max_ms": 0.0032089992600958794,
+        "samples_ms": [
+          0.0028340000426396728,
+          0.0028329995984677225,
+          0.0028329995984677225,
+          0.0028329995984677225,
+          0.0028340000426396728,
+          0.0032089992600958794,
+          0.0030000010156072676,
+          0.002791999577311799,
+          0.0028329995984677225,
+          0.0028750000637955964
+        ]
+      }
+    },
+    {
+      "attempts": 100,
+      "policy": "folding",
+      "error": "attempt digest catalog needs 7105 characters, exceeding budget 6000"
+    }
+  ],
+  "cost_scenarios": [
+    {
+      "iterations": 1,
+      "input_tokens_per_call": 500,
+      "output_tokens_per_call": 100,
+      "tokens_per_run": 600,
+      "dollars_per_run": 0.0018,
+      "trials_per_run_assuming_5_per_iteration": 5,
+      "dollars_per_1000_trials": 0.36,
+      "dollars_per_accepted_candidate_at_25pct_run_acceptance": 0.0072,
+      "dollars_per_accepted_candidate_at_100pct_run_acceptance": 0.0018
+    },
+    {
+      "iterations": 1,
+      "input_tokens_per_call": 4000,
+      "output_tokens_per_call": 800,
+      "tokens_per_run": 4800,
+      "dollars_per_run": 0.0144,
+      "trials_per_run_assuming_5_per_iteration": 5,
+      "dollars_per_1000_trials": 2.88,
+      "dollars_per_accepted_candidate_at_25pct_run_acceptance": 0.0576,
+      "dollars_per_accepted_candidate_at_100pct_run_acceptance": 0.0144
+    },
+    {
+      "iterations": 5,
+      "input_tokens_per_call": 500,
+      "output_tokens_per_call": 100,
+      "tokens_per_run": 3000,
+      "dollars_per_run": 0.009,
+      "trials_per_run_assuming_5_per_iteration": 25,
+      "dollars_per_1000_trials": 0.36,
+      "dollars_per_accepted_candidate_at_25pct_run_acceptance": 0.036,
+      "dollars_per_accepted_candidate_at_100pct_run_acceptance": 0.009
+    },
+    {
+      "iterations": 5,
+      "input_tokens_per_call": 4000,
+      "output_tokens_per_call": 800,
+      "tokens_per_run": 24000,
+      "dollars_per_run": 0.072,
+      "trials_per_run_assuming_5_per_iteration": 25,
+      "dollars_per_1000_trials": 2.88,
+      "dollars_per_accepted_candidate_at_25pct_run_acceptance": 0.288,
+      "dollars_per_accepted_candidate_at_100pct_run_acceptance": 0.072
+    },
+    {
+      "iterations": 20,
+      "input_tokens_per_call": 500,
+      "output_tokens_per_call": 100,
+      "tokens_per_run": 12000,
+      "dollars_per_run": 0.036,
+      "trials_per_run_assuming_5_per_iteration": 100,
+      "dollars_per_1000_trials": 0.36,
+      "dollars_per_accepted_candidate_at_25pct_run_acceptance": 0.144,
+      "dollars_per_accepted_candidate_at_100pct_run_acceptance": 0.036
+    },
+    {
+      "iterations": 20,
+      "input_tokens_per_call": 4000,
+      "output_tokens_per_call": 800,
+      "tokens_per_run": 96000,
+      "dollars_per_run": 0.288,
+      "trials_per_run_assuming_5_per_iteration": 100,
+      "dollars_per_1000_trials": 2.88,
+      "dollars_per_accepted_candidate_at_25pct_run_acceptance": 1.152,
+      "dollars_per_accepted_candidate_at_100pct_run_acceptance": 0.288
+    }
+  ]
+}
