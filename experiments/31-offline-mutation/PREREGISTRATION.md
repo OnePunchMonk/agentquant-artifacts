@@ -1,0 +1,13 @@
+# Preregistration: #31 offline mutation, 2026-11-28
+
+Hypothesis: evidence-conditioned prompt mutation achieves higher mean held-out net return than random prompt mutation under equal offline compute. This is a deliberately stringent wiring check; source inspection predicts a tie because the fallback planner does not use the prompt. A tie cannot demonstrate learning.
+
+Arms: existing `propose_mutation` and `propose_random_mutation`, each starting from the same `harness_v1_base` independently per episode. Supply the evidence arm the fixed synthetic structured failure `high_drawdown` (a fixture, not a claim about market outcomes); random ignores evidence. Each child is evaluated by the existing offline agent and shared holdout grader. Do not select a policy or revise methods using outcomes. Note the existing random pool permits a parent no-op while conditioned mutation avoids it; record actual patches.
+
+Matched budget: one mutation, one offline agent run with at most one iteration, same episode, seed and 5 bps transaction cost per arm. Zero LLM calls. Log all candidate backtests and failures. No memory carried between runs. Use fixed seeds 7, 11, 19, 23, 29, 31, 37, 41 for both arms.
+
+Data: two disjoint synthetic series generated with data seeds 4101 and 9103, each with six nonoverlapping episodes, each 220 dev bars followed by 60 holdout bars. No method design or candidate selection sees any holdout. The inner agent chooses its trading parameters from the episode's dev bars only; the selected policy is scored once per episode per arm on the untouched holdout, with past bars supplied solely as strategy warmup. The fixed diagnostic fixture is independent of both sets. Both sets are frozen in advance; second is a replication, not a tuning set.
+
+Primary metric: per seed, average holdout net return across six episodes. Compare paired per-seed conditioned minus random differences. Report mean and sample SD across seeds for each arm and the difference. Percentile 95% bootstrap CI resamples the eight paired seed differences 10,000 times using RNG seed 20261128. Count positive, zero, and negative differences with strict numerical comparison.
+
+Decision rule fixed now: stable only if a nonzero sign occurs in at least 7 of 8 seeds (80% rounded up), its bootstrap CI excludes zero in that direction, and the mean paired difference on the second episode set has the same strict sign. An incomplete run or any missing cell is inconclusive. If the rule is not met, label inconclusive; a stable negative sign is a stable disadvantage, not support for the hypothesis. This bootstrap measures seed variation conditional on these synthetic episodes, not uncertainty across independent markets.
