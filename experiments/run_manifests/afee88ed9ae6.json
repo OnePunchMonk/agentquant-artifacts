@@ -1,0 +1,58 @@
+{
+  "run_id": "afee88ed9ae6",
+  "parent_policy": null,
+  "data_hash": "babfd0d2020c80e4",
+  "time_boundary": "2015-09-04 00:00:00",
+  "config_hash": null,
+  "memory_snapshot_id": "84b273cbce56035b",
+  "seeds": {},
+  "attempted_candidates": [
+    {
+      "params": {
+        "fast_window": 17,
+        "slow_window": 91
+      },
+      "sharpe": 0.7785521064534908,
+      "generation_method": "grid_search"
+    },
+    {
+      "params": {
+        "fast_window": 15,
+        "slow_window": 80
+      },
+      "sharpe": 0.5777289125204144,
+      "generation_method": "grid_search"
+    },
+    {
+      "params": {
+        "fast_window": 20,
+        "slow_window": 100
+      },
+      "sharpe": 0.5022159635423116,
+      "generation_method": "grid_search"
+    },
+    {
+      "params": {
+        "fast_window": 63,
+        "slow_window": 252
+      },
+      "sharpe": 0.0,
+      "generation_method": "grid_search"
+    },
+    {
+      "params": {
+        "fast_window": 20,
+        "slow_window": 60
+      },
+      "sharpe": -0.08298866074814899,
+      "generation_method": "grid_search"
+    }
+  ],
+  "fallback_path": [],
+  "failures": [],
+  "costs": {
+    "tool_calls": 0.0
+  },
+  "run_status": "passed_quality_gate",
+  "started_at": "2026-11-27T18:14:02.084992+00:00"
+}
