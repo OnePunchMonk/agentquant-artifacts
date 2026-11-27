@@ -170,7 +170,7 @@ def _nla_records_to_dataframe(records: List[NLARecord]) -> pd.DataFrame:
 def render_research_workspace() -> None:
     """Render the platform-style experiment registry."""
     runs = load_research_workspace(
-        experiments_dir=Path("experiments"),
+        experiments_dir=Path(".agentquant"),
         results_db_path=Path(config.results_db_path),
     )
     summary = summarize_workspace(runs)
