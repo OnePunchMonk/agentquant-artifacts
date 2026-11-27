@@ -8,7 +8,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from src.demo import make_demo_data
 from src.agent.agent_graph import run_agent
 from src.agent.trace import TraceRecorder
-from src.integrations.harnesskit_bridge import to_trajectory_dict
+from experimental.harnesskit_bridge import to_trajectory_dict
 
 
 def main() -> int:
