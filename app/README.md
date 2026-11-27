@@ -15,4 +15,4 @@ Run it from the AgentQuant checkout: the dashboard reads `experiments/` and `res
 | `streamlit_app.py` | the app |
 | `workspace.py` | loads experiment runs and builds the research memo (was `src/research/workspace.py`) |
 | `plots.py` | plotting helpers (not imported by the app) |
-| `tests/test_workspace.py` | `pytest app/tests` from this directory |
+| `../tests/test_workspace.py` | `pytest tests` from the repo root |
