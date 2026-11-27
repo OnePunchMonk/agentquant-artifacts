@@ -314,7 +314,7 @@ def _runs_from_results_store(db_path: Path) -> List[ResearchRun]:
     if not db_path.exists():
         return []
 
-    from experiments.results_store import ResultsStore
+    from src.research.results_store import ResultsStore
 
     runs = []
     store = ResultsStore(str(db_path))
@@ -350,8 +350,8 @@ def _runs_from_results_store(db_path: Path) -> List[ResearchRun]:
 
 
 def load_research_workspace(
-    experiments_dir: str | Path = "experiments",
-    results_db_path: str | Path = "experiments/results.db",
+    experiments_dir: str | Path = ".agentquant",
+    results_db_path: str | Path = ".agentquant/results.db",
 ) -> List[ResearchRun]:
     """Load platform-ready research runs from known local experiment artifacts."""
     exp_dir = Path(experiments_dir)

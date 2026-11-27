@@ -16,7 +16,7 @@ from workspace import (
 
 
 def test_load_research_workspace_aggregates_csv_artifacts(tmp_path):
-    exp_dir = tmp_path / "experiments"
+    exp_dir = tmp_path / ".agentquant"
     exp_dir.mkdir()
 
     pd.DataFrame({
@@ -50,7 +50,7 @@ def test_load_research_workspace_aggregates_csv_artifacts(tmp_path):
 
 
 def test_workspace_summary_selects_best_robustness(tmp_path):
-    exp_dir = tmp_path / "experiments"
+    exp_dir = tmp_path / ".agentquant"
     exp_dir.mkdir()
 
     pd.DataFrame({
@@ -69,7 +69,7 @@ def test_workspace_summary_selects_best_robustness(tmp_path):
 
 
 def test_dataframe_and_memo_are_dashboard_ready(tmp_path):
-    exp_dir = tmp_path / "experiments"
+    exp_dir = tmp_path / ".agentquant"
     exp_dir.mkdir()
 
     pd.DataFrame({

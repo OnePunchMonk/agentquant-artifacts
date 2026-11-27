@@ -8,7 +8,7 @@ pip install -r <path-to>/agentquant-artifacts/app/requirements.txt
 cd <path-to>/AgentQuant && streamlit run <path-to>/agentquant-artifacts/app/streamlit_app.py
 ```
 
-Run it from the AgentQuant checkout: the dashboard reads `experiments/` and `results/` there and imports `experiments.results_store`.
+Run it from the AgentQuant checkout: the dashboard reads `.agentquant/` and `results/` there and imports `src.research.results_store`.
 
 | File | Role |
 |---|---|
