@@ -17,6 +17,14 @@ python scripts/benchmark_hypothesis_techniques.py --mode historical --symbol SPY
 python scripts/benchmark_hypothesis_techniques.py --mode historical --csv /path/to/spy.csv --candidate-budget 4 --cost-bps 5
 ```
 
+Render a per-regime comparison from the checked-in historical result:
+
+```bash
+python benchmarks/render_hypothesis_comparison.py
+```
+
+This writes [`HYPOTHESIS_AGENT_COMPARISON.md`](HYPOTHESIS_AGENT_COMPARISON.md). The report derives rankings and macro summaries directly from the result JSON, records its price hash, and states the limits of the comparison. Pass `--input` and `--output` to render another compatible historical result.
+
 The historical mode evaluates each candidate's momentum, mean-reversion, or volatility signal from its proposed parameters. Signals are lagged one bar; turnover incurs 5 bps per unit position change by default. Every fixed date window is split chronologically: first 60% for training and final 40% as holdout. Eight calendar windows and exact inclusive boundaries are embedded in the JSON output. Candidate count is capped at the same requested budget per technique. Output records train and holdout metrics, split dates, observation counts, price source, date span, and cost assumptions. The dates are pinned in source rather than inferred from holdout returns.
 
 If Yahoo Finance is unavailable or a window lacks sufficient rows, the historical run stops with an error. It never substitutes fixture data. CSV `Close` inputs may be unadjusted; the provenance identifies the selected column, so use `Adj Close` when available.

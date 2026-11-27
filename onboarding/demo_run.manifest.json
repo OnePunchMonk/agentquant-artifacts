@@ -1,0 +1,58 @@
+{
+  "run_id": "eccf7402c251",
+  "parent_policy": null,
+  "data_hash": "a0a40dfffa3da0ff",
+  "time_boundary": "2026-03-23 00:00:00",
+  "config_hash": null,
+  "memory_snapshot_id": "61118c2e644563a3",
+  "seeds": {},
+  "attempted_candidates": [
+    {
+      "params": {
+        "fast_window": 20,
+        "slow_window": 100
+      },
+      "sharpe": 1.1386417388629342,
+      "generation_method": "grid_search"
+    },
+    {
+      "params": {
+        "fast_window": 17,
+        "slow_window": 91
+      },
+      "sharpe": 1.017127127759648,
+      "generation_method": "grid_search"
+    },
+    {
+      "params": {
+        "fast_window": 50,
+        "slow_window": 150
+      },
+      "sharpe": 0.8383540733845274,
+      "generation_method": "grid_search"
+    },
+    {
+      "params": {
+        "fast_window": 63,
+        "slow_window": 252
+      },
+      "sharpe": 0.5070036995938426,
+      "generation_method": "grid_search"
+    },
+    {
+      "params": {
+        "fast_window": 50,
+        "slow_window": 200
+      },
+      "sharpe": 0.18985145866436678,
+      "generation_method": "grid_search"
+    }
+  ],
+  "fallback_path": [],
+  "failures": [],
+  "costs": {
+    "tool_calls": 0.0
+  },
+  "run_status": "passed_quality_gate",
+  "started_at": "2026-11-27T19:00:27.119919+00:00"
+}

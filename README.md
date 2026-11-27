@@ -3,10 +3,15 @@
 Docs, diagrams, screenshots, notebooks and planning notes for [AgentQuant](https://github.com/OnePunchMonk/AgentQuant).
 The code, tests, CI and the result files that CI checks stay in that repo. This repo holds everything else.
 
+## Evidence status
+
+The current offline walk-forward and mutation fixtures do not establish that diagnosis-conditioned search improves held-out performance with a live model. The preregistered offline mutation check found identical evidence-conditioned and random-arm scores because `FallbackPlanner` does not consume prompt mutations. A matched three-arm live-model comparison across five seeds, with proposals and backtests budgeted equally and a paired bootstrap interval, has not been run. See [the #31 offline mutation report](experiments/31-offline-mutation/README.md) for its scope and limitations. No out-of-sample headline result is claimed yet.
+
 | Path | What is in it |
 |---|---|
 | `docs/` | Design docs and experiment write-ups (memory layer, sidecars, benchmarks, tool contract, paper draft). `docs/diagrams/` has the figures. |
-| `notes/` | Planning and history: CHANGELOG, DESIGN, ROADMAP, LEARNINGS, harness-evolution guide and results. |
+| `notes/` | Planning and history: CHANGELOG, DESIGN and ROADMAP. |
+| `docs/archive/` | Legacy harness-evolution guide and results, plus historical learnings. |
 | `optimizations/` | Measured runtime improvements with before and after diagrams. |
 | `notebooks/` | Colab and demo notebooks. |
 | `screenshots/` | App screenshots. |

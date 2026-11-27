@@ -317,7 +317,7 @@ state = apply_harness_config(state, config)
 
 ## See Also
 
-- `HARNESS_EVOLUTION_EXECUTION_GUIDE.md` — Setup and running
+- [`docs/archive/HARNESS_EVOLUTION_EXECUTION_GUIDE.md`](archive/HARNESS_EVOLUTION_EXECUTION_GUIDE.md) — Setup and running
 - `scripts/harness_evolution_6_epochs.py` — 6-epoch manual runner
 - `scripts/benchmark_harness_evolution.py` — Benchmarking system
 - `src/agent/harness_config.py` — Configuration management
