@@ -16,7 +16,7 @@ Scripts import `src.*` from that install. This repo’s root is **not** added to
 
 | Script | Purpose |
 | --- | --- |
-| `export_research_memo.py` | P3 episode bundle + memo (Markdown/HTML/JSON) |
+| `export_research_memo.py` | Wrapper for `agentquant export-memo` (install package first) |
 | `oos_headline_benchmark.py` | Fixture sealed-holdout arms table (#42) |
 | `benchmark_hypothesis_techniques.py` | Offline hypothesis-generator comparison (#24) |
 | `gate_power_study.py` | Gate power table (#48) |

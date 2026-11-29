@@ -16,7 +16,8 @@ From this repo (agentquant-artifacts), with AgentQuant installed: `pip install -
 ## Run a full episode
 
 ```bash
-python scripts/export_research_memo.py --episodes 4
+agentquant export-memo --episodes 4
+# or: python scripts/export_research_memo.py  (same entrypoint)
 ```
 
 Faster smoke:
