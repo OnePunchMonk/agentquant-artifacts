@@ -9,10 +9,13 @@ from pathlib import Path
 from types import SimpleNamespace
 
 import numpy as np
-
 from src.agent.generators.provider_hyde import ProviderHydeGenerator
-from src.agent.hyde_retrieval import Evidence, HydeRetrievalTool, HypothesisRequest, LexicalSimilarity
-from src.agent.parameter_grid import ParameterGrid
+from src.agent.hyde_retrieval import (
+    Evidence,
+    HydeRetrievalTool,
+    HypothesisRequest,
+    LexicalSimilarity,
+)
 
 SEEDS = (7, 11, 19, 23, 29, 31, 37, 41)
 # The stub expansions and labels are handcrafted for this controlled fixture.
