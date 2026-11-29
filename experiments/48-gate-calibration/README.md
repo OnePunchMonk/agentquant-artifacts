@@ -27,4 +27,12 @@ From the artifacts repository, with the main checkout at the user-specified path
 PYTHONPATH=/Users/aggar/AgentQuant /Users/aggar/AgentQuant/.venv/bin/python experiments/48-gate-calibration/run.py
 ```
 
+**Issue #48 1k-null supplement:** faster gate-only sweep (one decision per family):
+
+```sh
+PYTHONPATH=/Users/aggar/AgentQuant python scripts/gate_power_study.py --null-families 1000 --bootstrap 999
+```
+
+Writes `results/gate_null_monte_carlo.json` (CPU-heavy; use a smaller `--null-families` for smoke tests).
+
 The script sets `AGENTQUANT_RUNS_DIR` to a fresh temporary directory before importing `src`. It overwrites `results/calibration.json`; preserve it separately if comparing runs. The JSON contains all score vectors, selected candidates, bootstrap seeds, decisions and summaries. Source checkout HEAD was `e87338241fffba04db157f3c71b3b01dc994810c`; `src/gate` had no tracked modifications at inspection. Python 3.12.13, NumPy 1.26.4, macOS 26.5.2, arm64 CPU, CPU only. The simulation took **22.79 seconds** wall time; CPU model and memory capacity were not available through the sandbox. The JSON records a SHA-256 of the script. No package installs or main-repository edits were made.

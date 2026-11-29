@@ -1,0 +1,20 @@
+{
+  "study": "null_false_promotion",
+  "null": {
+    "n_families": 1000,
+    "n_candidates_per_family": 5,
+    "null_candidate_slots": 5000,
+    "n_observations_per_trial": 10,
+    "n_bootstrap": 999,
+    "false_promotion_count": 37,
+    "false_promotion_rate": 0.037,
+    "wilson95": [
+      0.026961180875554734,
+      0.05058239748206931
+    ],
+    "wilson_contains_0_05": true,
+    "within_prd_tolerance_0_02_0_08": true,
+    "note": "CPU-only; complements experiments/48-gate-calibration for issue #48."
+  },
+  "command": "python scripts/gate_power_study.py --null-families 1000 --null-candidates 5"
+}

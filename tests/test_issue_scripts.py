@@ -74,6 +74,23 @@ def test_export_research_memo_writes_bundle_and_memo(tmp_path, monkeypatch):
     assert "Replayed bundle" in replay.stdout
 
 
+def test_gate_null_study_smoke():
+    _run([
+        sys.executable,
+        "scripts/gate_power_study.py",
+        "--null-families",
+        "12",
+        "--bootstrap",
+        "999",
+    ])
+    # default write is results/gate_null_monte_carlo.json under ROOT
+    default = ROOT / "results" / "gate_null_monte_carlo.json"
+    assert default.exists()
+    report = json.loads(default.read_text(encoding="utf-8"))
+    assert report["study"] == "null_false_promotion"
+    assert report["null"]["n_families"] == 12
+
+
 def test_oos_headline_benchmark_writes_summary(tmp_path):
     json_out = tmp_path / "oos.json"
     md_out = tmp_path / "oos.md"
