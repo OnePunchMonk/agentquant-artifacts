@@ -2,6 +2,8 @@
 
 Living checklist for the gate follow-up epic. **Last updated:** 2026-11-29.
 
+**Calendar, GPU, sandbox, and adoption work** lives in **[#55 — STRETCH ISSUE](https://github.com/OnePunchMonk/AgentQuant/issues/55)**. Keep #48 for code-complete gate/leakage/prospective wiring; do not block #48 on #55 prerequisites.
+
 Legend: ✅ done (repro artifact or test) · 🔶 partial · ⬜ blocked (time, GPU, spend, or scope)
 
 ## Milestone 1 — statistics and integration
