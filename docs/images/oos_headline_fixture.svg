@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320">
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="360" y="24" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#0f172a">Mean sealed holdout net return by arm (fixture)</text>
+<line x1="120" y1="128" x2="696" y2="128" stroke="#94a3b8" stroke-width="1"/>
+<rect x="128" y="128" width="84" height="144" fill="#f97316"/>
+<text x="170" y="304" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#334155">fixed</text>
+<rect x="224" y="33" width="84" height="95" fill="#0ea5e9"/>
+<text x="266" y="304" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#334155">frozen_agent</text>
+<rect x="320" y="25" width="84" height="103" fill="#0ea5e9"/>
+<text x="362" y="304" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#334155">grid_search</text>
+<rect x="416" y="33" width="84" height="95" fill="#0ea5e9"/>
+<text x="458" y="304" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#334155">mutation_evidence</text>
+<rect x="512" y="33" width="84" height="95" fill="#0ea5e9"/>
+<text x="554" y="304" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#334155">mutation_random</text>
+<rect x="608" y="25" width="84" height="103" fill="#0ea5e9"/>
+<text x="650" y="304" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#334155">random_search</text>
+</svg>

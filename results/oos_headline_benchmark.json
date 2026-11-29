@@ -1,0 +1,1255 @@
+{
+  "evidence_tier": "fixture_demo",
+  "ohlcv_seed": 7,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "n_episodes": 4,
+  "cost_bps": 5.0,
+  "api_cost_usd": 0.0,
+  "rows": [
+    {
+      "arm": "fixed",
+      "seed": 1,
+      "episode_id": "ep00",
+      "holdout_net_return": -0.09721431344455755,
+      "status": "ok",
+      "n_candidates": 1,
+      "tool_calls": 0,
+      "wall_time_s": 0.003912925720214844
+    },
+    {
+      "arm": "fixed",
+      "seed": 1,
+      "episode_id": "ep01",
+      "holdout_net_return": -0.13601848460331056,
+      "status": "ok",
+      "n_candidates": 1,
+      "tool_calls": 0,
+      "wall_time_s": 0.0007960796356201172
+    },
+    {
+      "arm": "fixed",
+      "seed": 1,
+      "episode_id": "ep02",
+      "holdout_net_return": -0.13705072292717668,
+      "status": "ok",
+      "n_candidates": 1,
+      "tool_calls": 0,
+      "wall_time_s": 0.0007891654968261719
+    },
+    {
+      "arm": "fixed",
+      "seed": 1,
+      "episode_id": "ep03",
+      "holdout_net_return": -0.02728233054260587,
+      "status": "ok",
+      "n_candidates": 1,
+      "tool_calls": 0,
+      "wall_time_s": 0.0007297992706298828
+    },
+    {
+      "arm": "fixed",
+      "seed": 2,
+      "episode_id": "ep00",
+      "holdout_net_return": -0.09721431344455755,
+      "status": "ok",
+      "n_candidates": 1,
+      "tool_calls": 0,
+      "wall_time_s": 0.0007548332214355469
+    },
+    {
+      "arm": "fixed",
+      "seed": 2,
+      "episode_id": "ep01",
+      "holdout_net_return": -0.13601848460331056,
+      "status": "ok",
+      "n_candidates": 1,
+      "tool_calls": 0,
+      "wall_time_s": 0.0007832050323486328
+    },
+    {
+      "arm": "fixed",
+      "seed": 2,
+      "episode_id": "ep02",
+      "holdout_net_return": -0.13705072292717668,
+      "status": "ok",
+      "n_candidates": 1,
+      "tool_calls": 0,
+      "wall_time_s": 0.0007548332214355469
+    },
+    {
+      "arm": "fixed",
+      "seed": 2,
+      "episode_id": "ep03",
+      "holdout_net_return": -0.02728233054260587,
+      "status": "ok",
+      "n_candidates": 1,
+      "tool_calls": 0,
+      "wall_time_s": 0.0007548332214355469
+    },
+    {
+      "arm": "fixed",
+      "seed": 3,
+      "episode_id": "ep00",
+      "holdout_net_return": -0.09721431344455755,
+      "status": "ok",
+      "n_candidates": 1,
+      "tool_calls": 0,
+      "wall_time_s": 0.0007891654968261719
+    },
+    {
+      "arm": "fixed",
+      "seed": 3,
+      "episode_id": "ep01",
+      "holdout_net_return": -0.13601848460331056,
+      "status": "ok",
+      "n_candidates": 1,
+      "tool_calls": 0,
+      "wall_time_s": 0.0007510185241699219
+    },
+    {
+      "arm": "fixed",
+      "seed": 3,
+      "episode_id": "ep02",
+      "holdout_net_return": -0.13705072292717668,
+      "status": "ok",
+      "n_candidates": 1,
+      "tool_calls": 0,
+      "wall_time_s": 0.0007810592651367188
+    },
+    {
+      "arm": "fixed",
+      "seed": 3,
+      "episode_id": "ep03",
+      "holdout_net_return": -0.02728233054260587,
+      "status": "ok",
+      "n_candidates": 1,
+      "tool_calls": 0,
+      "wall_time_s": 0.0007498264312744141
+    },
+    {
+      "arm": "fixed",
+      "seed": 4,
+      "episode_id": "ep00",
+      "holdout_net_return": -0.09721431344455755,
+      "status": "ok",
+      "n_candidates": 1,
+      "tool_calls": 0,
+      "wall_time_s": 0.0008840560913085938
+    },
+    {
+      "arm": "fixed",
+      "seed": 4,
+      "episode_id": "ep01",
+      "holdout_net_return": -0.13601848460331056,
+      "status": "ok",
+      "n_candidates": 1,
+      "tool_calls": 0,
+      "wall_time_s": 0.0008862018585205078
+    },
+    {
+      "arm": "fixed",
+      "seed": 4,
+      "episode_id": "ep02",
+      "holdout_net_return": -0.13705072292717668,
+      "status": "ok",
+      "n_candidates": 1,
+      "tool_calls": 0,
+      "wall_time_s": 0.0007531642913818359
+    },
+    {
+      "arm": "fixed",
+      "seed": 4,
+      "episode_id": "ep03",
+      "holdout_net_return": -0.02728233054260587,
+      "status": "ok",
+      "n_candidates": 1,
+      "tool_calls": 0,
+      "wall_time_s": 0.0007598400115966797
+    },
+    {
+      "arm": "fixed",
+      "seed": 5,
+      "episode_id": "ep00",
+      "holdout_net_return": -0.09721431344455755,
+      "status": "ok",
+      "n_candidates": 1,
+      "tool_calls": 0,
+      "wall_time_s": 0.0007791519165039062
+    },
+    {
+      "arm": "fixed",
+      "seed": 5,
+      "episode_id": "ep01",
+      "holdout_net_return": -0.13601848460331056,
+      "status": "ok",
+      "n_candidates": 1,
+      "tool_calls": 0,
+      "wall_time_s": 0.0007708072662353516
+    },
+    {
+      "arm": "fixed",
+      "seed": 5,
+      "episode_id": "ep02",
+      "holdout_net_return": -0.13705072292717668,
+      "status": "ok",
+      "n_candidates": 1,
+      "tool_calls": 0,
+      "wall_time_s": 0.0008230209350585938
+    },
+    {
+      "arm": "fixed",
+      "seed": 5,
+      "episode_id": "ep03",
+      "holdout_net_return": -0.02728233054260587,
+      "status": "ok",
+      "n_candidates": 1,
+      "tool_calls": 0,
+      "wall_time_s": 0.0007607936859130859
+    },
+    {
+      "arm": "random_search",
+      "seed": 1,
+      "episode_id": "ep00",
+      "holdout_net_return": 0.011644696489431894,
+      "status": "ok",
+      "n_candidates": 8,
+      "tool_calls": 0,
+      "wall_time_s": 0.008244037628173828
+    },
+    {
+      "arm": "random_search",
+      "seed": 1,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 8,
+      "tool_calls": 0,
+      "wall_time_s": 0.0062329769134521484
+    },
+    {
+      "arm": "random_search",
+      "seed": 1,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.051242327958000544,
+      "status": "ok",
+      "n_candidates": 8,
+      "tool_calls": 0,
+      "wall_time_s": 0.0060160160064697266
+    },
+    {
+      "arm": "random_search",
+      "seed": 1,
+      "episode_id": "ep03",
+      "holdout_net_return": -0.051212639842595276,
+      "status": "ok",
+      "n_candidates": 8,
+      "tool_calls": 0,
+      "wall_time_s": 0.006265878677368164
+    },
+    {
+      "arm": "random_search",
+      "seed": 2,
+      "episode_id": "ep00",
+      "holdout_net_return": 0.011644696489431894,
+      "status": "ok",
+      "n_candidates": 8,
+      "tool_calls": 0,
+      "wall_time_s": 0.006089925765991211
+    },
+    {
+      "arm": "random_search",
+      "seed": 2,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 8,
+      "tool_calls": 0,
+      "wall_time_s": 0.005955934524536133
+    },
+    {
+      "arm": "random_search",
+      "seed": 2,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.017959341534061313,
+      "status": "ok",
+      "n_candidates": 8,
+      "tool_calls": 0,
+      "wall_time_s": 0.006030082702636719
+    },
+    {
+      "arm": "random_search",
+      "seed": 2,
+      "episode_id": "ep03",
+      "holdout_net_return": -0.051212639842595276,
+      "status": "ok",
+      "n_candidates": 8,
+      "tool_calls": 0,
+      "wall_time_s": 0.006035804748535156
+    },
+    {
+      "arm": "random_search",
+      "seed": 3,
+      "episode_id": "ep00",
+      "holdout_net_return": 0.011644696489431894,
+      "status": "ok",
+      "n_candidates": 8,
+      "tool_calls": 0,
+      "wall_time_s": 0.005689144134521484
+    },
+    {
+      "arm": "random_search",
+      "seed": 3,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 8,
+      "tool_calls": 0,
+      "wall_time_s": 0.006165266036987305
+    },
+    {
+      "arm": "random_search",
+      "seed": 3,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.017959341534061313,
+      "status": "ok",
+      "n_candidates": 8,
+      "tool_calls": 0,
+      "wall_time_s": 0.005948781967163086
+    },
+    {
+      "arm": "random_search",
+      "seed": 3,
+      "episode_id": "ep03",
+      "holdout_net_return": 0.002909242153360747,
+      "status": "ok",
+      "n_candidates": 8,
+      "tool_calls": 0,
+      "wall_time_s": 0.006187915802001953
+    },
+    {
+      "arm": "random_search",
+      "seed": 4,
+      "episode_id": "ep00",
+      "holdout_net_return": 0.011644696489431894,
+      "status": "ok",
+      "n_candidates": 8,
+      "tool_calls": 0,
+      "wall_time_s": 0.005689859390258789
+    },
+    {
+      "arm": "random_search",
+      "seed": 4,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 8,
+      "tool_calls": 0,
+      "wall_time_s": 0.005836009979248047
+    },
+    {
+      "arm": "random_search",
+      "seed": 4,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.017959341534061313,
+      "status": "ok",
+      "n_candidates": 8,
+      "tool_calls": 0,
+      "wall_time_s": 0.006048917770385742
+    },
+    {
+      "arm": "random_search",
+      "seed": 4,
+      "episode_id": "ep03",
+      "holdout_net_return": -0.051212639842595276,
+      "status": "ok",
+      "n_candidates": 8,
+      "tool_calls": 0,
+      "wall_time_s": 0.0061550140380859375
+    },
+    {
+      "arm": "random_search",
+      "seed": 5,
+      "episode_id": "ep00",
+      "holdout_net_return": 0.011644696489431894,
+      "status": "ok",
+      "n_candidates": 8,
+      "tool_calls": 0,
+      "wall_time_s": 0.005936861038208008
+    },
+    {
+      "arm": "random_search",
+      "seed": 5,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 8,
+      "tool_calls": 0,
+      "wall_time_s": 0.006068229675292969
+    },
+    {
+      "arm": "random_search",
+      "seed": 5,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.017959341534061313,
+      "status": "ok",
+      "n_candidates": 8,
+      "tool_calls": 0,
+      "wall_time_s": 0.005906820297241211
+    },
+    {
+      "arm": "random_search",
+      "seed": 5,
+      "episode_id": "ep03",
+      "holdout_net_return": -0.051212639842595276,
+      "status": "ok",
+      "n_candidates": 8,
+      "tool_calls": 0,
+      "wall_time_s": 0.006093025207519531
+    },
+    {
+      "arm": "grid_search",
+      "seed": 1,
+      "episode_id": "ep00",
+      "holdout_net_return": 0.011644696489431894,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.0071489810943603516
+    },
+    {
+      "arm": "grid_search",
+      "seed": 1,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.0072591304779052734
+    },
+    {
+      "arm": "grid_search",
+      "seed": 1,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.017959341534061313,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.00745081901550293
+    },
+    {
+      "arm": "grid_search",
+      "seed": 1,
+      "episode_id": "ep03",
+      "holdout_net_return": -0.051212639842595276,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.007709980010986328
+    },
+    {
+      "arm": "grid_search",
+      "seed": 2,
+      "episode_id": "ep00",
+      "holdout_net_return": 0.011644696489431894,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.007297992706298828
+    },
+    {
+      "arm": "grid_search",
+      "seed": 2,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.007506132125854492
+    },
+    {
+      "arm": "grid_search",
+      "seed": 2,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.017959341534061313,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.007524728775024414
+    },
+    {
+      "arm": "grid_search",
+      "seed": 2,
+      "episode_id": "ep03",
+      "holdout_net_return": -0.051212639842595276,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.007280826568603516
+    },
+    {
+      "arm": "grid_search",
+      "seed": 3,
+      "episode_id": "ep00",
+      "holdout_net_return": 0.011644696489431894,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.007132768630981445
+    },
+    {
+      "arm": "grid_search",
+      "seed": 3,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.007242918014526367
+    },
+    {
+      "arm": "grid_search",
+      "seed": 3,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.017959341534061313,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.0074939727783203125
+    },
+    {
+      "arm": "grid_search",
+      "seed": 3,
+      "episode_id": "ep03",
+      "holdout_net_return": -0.051212639842595276,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.007842063903808594
+    },
+    {
+      "arm": "grid_search",
+      "seed": 4,
+      "episode_id": "ep00",
+      "holdout_net_return": 0.011644696489431894,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.008102178573608398
+    },
+    {
+      "arm": "grid_search",
+      "seed": 4,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.00818777084350586
+    },
+    {
+      "arm": "grid_search",
+      "seed": 4,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.017959341534061313,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.007497072219848633
+    },
+    {
+      "arm": "grid_search",
+      "seed": 4,
+      "episode_id": "ep03",
+      "holdout_net_return": -0.051212639842595276,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.0076520442962646484
+    },
+    {
+      "arm": "grid_search",
+      "seed": 5,
+      "episode_id": "ep00",
+      "holdout_net_return": 0.011644696489431894,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.007290840148925781
+    },
+    {
+      "arm": "grid_search",
+      "seed": 5,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.0072247982025146484
+    },
+    {
+      "arm": "grid_search",
+      "seed": 5,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.017959341534061313,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.007871150970458984
+    },
+    {
+      "arm": "grid_search",
+      "seed": 5,
+      "episode_id": "ep03",
+      "holdout_net_return": -0.051212639842595276,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.007522106170654297
+    },
+    {
+      "arm": "frozen_agent",
+      "seed": 1,
+      "episode_id": "ep00",
+      "holdout_net_return": -0.0018184175420485893,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.9358251094818115
+    },
+    {
+      "arm": "frozen_agent",
+      "seed": 1,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.053974151611328125
+    },
+    {
+      "arm": "frozen_agent",
+      "seed": 1,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.017959341534061313,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.03448796272277832
+    },
+    {
+      "arm": "frozen_agent",
+      "seed": 1,
+      "episode_id": "ep03",
+      "holdout_net_return": 0.012195149701219599,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.035073041915893555
+    },
+    {
+      "arm": "frozen_agent",
+      "seed": 2,
+      "episode_id": "ep00",
+      "holdout_net_return": -0.0018184175420485893,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.03848075866699219
+    },
+    {
+      "arm": "frozen_agent",
+      "seed": 2,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.05733895301818848
+    },
+    {
+      "arm": "frozen_agent",
+      "seed": 2,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.017959341534061313,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.039357900619506836
+    },
+    {
+      "arm": "frozen_agent",
+      "seed": 2,
+      "episode_id": "ep03",
+      "holdout_net_return": 0.012195149701219599,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.042585134506225586
+    },
+    {
+      "arm": "frozen_agent",
+      "seed": 3,
+      "episode_id": "ep00",
+      "holdout_net_return": -0.0018184175420485893,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.03963494300842285
+    },
+    {
+      "arm": "frozen_agent",
+      "seed": 3,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.05566120147705078
+    },
+    {
+      "arm": "frozen_agent",
+      "seed": 3,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.017959341534061313,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.047576189041137695
+    },
+    {
+      "arm": "frozen_agent",
+      "seed": 3,
+      "episode_id": "ep03",
+      "holdout_net_return": 0.012195149701219599,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.03793215751647949
+    },
+    {
+      "arm": "frozen_agent",
+      "seed": 4,
+      "episode_id": "ep00",
+      "holdout_net_return": -0.0018184175420485893,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.039617061614990234
+    },
+    {
+      "arm": "frozen_agent",
+      "seed": 4,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.05559396743774414
+    },
+    {
+      "arm": "frozen_agent",
+      "seed": 4,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.017959341534061313,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.036740779876708984
+    },
+    {
+      "arm": "frozen_agent",
+      "seed": 4,
+      "episode_id": "ep03",
+      "holdout_net_return": 0.012195149701219599,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.0378727912902832
+    },
+    {
+      "arm": "frozen_agent",
+      "seed": 5,
+      "episode_id": "ep00",
+      "holdout_net_return": -0.0018184175420485893,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.03915905952453613
+    },
+    {
+      "arm": "frozen_agent",
+      "seed": 5,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.05384230613708496
+    },
+    {
+      "arm": "frozen_agent",
+      "seed": 5,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.051242327958000544,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.0350339412689209
+    },
+    {
+      "arm": "frozen_agent",
+      "seed": 5,
+      "episode_id": "ep03",
+      "holdout_net_return": 0.012195149701219599,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.035088300704956055
+    },
+    {
+      "arm": "mutation_evidence",
+      "seed": 1,
+      "episode_id": "ep00",
+      "holdout_net_return": -0.0018184175420485893,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.03730893135070801
+    },
+    {
+      "arm": "mutation_evidence",
+      "seed": 1,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.05469989776611328
+    },
+    {
+      "arm": "mutation_evidence",
+      "seed": 1,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.017959341534061313,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.03509092330932617
+    },
+    {
+      "arm": "mutation_evidence",
+      "seed": 1,
+      "episode_id": "ep03",
+      "holdout_net_return": 0.012195149701219599,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.03575277328491211
+    },
+    {
+      "arm": "mutation_evidence",
+      "seed": 2,
+      "episode_id": "ep00",
+      "holdout_net_return": -0.0018184175420485893,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.037030935287475586
+    },
+    {
+      "arm": "mutation_evidence",
+      "seed": 2,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.05445098876953125
+    },
+    {
+      "arm": "mutation_evidence",
+      "seed": 2,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.017959341534061313,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.034989118576049805
+    },
+    {
+      "arm": "mutation_evidence",
+      "seed": 2,
+      "episode_id": "ep03",
+      "holdout_net_return": 0.012195149701219599,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.036194801330566406
+    },
+    {
+      "arm": "mutation_evidence",
+      "seed": 3,
+      "episode_id": "ep00",
+      "holdout_net_return": -0.0018184175420485893,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.04181075096130371
+    },
+    {
+      "arm": "mutation_evidence",
+      "seed": 3,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.05489087104797363
+    },
+    {
+      "arm": "mutation_evidence",
+      "seed": 3,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.017959341534061313,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.03578686714172363
+    },
+    {
+      "arm": "mutation_evidence",
+      "seed": 3,
+      "episode_id": "ep03",
+      "holdout_net_return": 0.012195149701219599,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.03627586364746094
+    },
+    {
+      "arm": "mutation_evidence",
+      "seed": 4,
+      "episode_id": "ep00",
+      "holdout_net_return": -0.0018184175420485893,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.03731107711791992
+    },
+    {
+      "arm": "mutation_evidence",
+      "seed": 4,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.05536675453186035
+    },
+    {
+      "arm": "mutation_evidence",
+      "seed": 4,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.017959341534061313,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.047634124755859375
+    },
+    {
+      "arm": "mutation_evidence",
+      "seed": 4,
+      "episode_id": "ep03",
+      "holdout_net_return": 0.012195149701219599,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.037405967712402344
+    },
+    {
+      "arm": "mutation_evidence",
+      "seed": 5,
+      "episode_id": "ep00",
+      "holdout_net_return": -0.0018184175420485893,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.03688192367553711
+    },
+    {
+      "arm": "mutation_evidence",
+      "seed": 5,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.05605196952819824
+    },
+    {
+      "arm": "mutation_evidence",
+      "seed": 5,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.051242327958000544,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.040930986404418945
+    },
+    {
+      "arm": "mutation_evidence",
+      "seed": 5,
+      "episode_id": "ep03",
+      "holdout_net_return": 0.012195149701219599,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.035927772521972656
+    },
+    {
+      "arm": "mutation_random",
+      "seed": 1,
+      "episode_id": "ep00",
+      "holdout_net_return": -0.0018184175420485893,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.03646111488342285
+    },
+    {
+      "arm": "mutation_random",
+      "seed": 1,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.05394291877746582
+    },
+    {
+      "arm": "mutation_random",
+      "seed": 1,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.017959341534061313,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.034784793853759766
+    },
+    {
+      "arm": "mutation_random",
+      "seed": 1,
+      "episode_id": "ep03",
+      "holdout_net_return": 0.012195149701219599,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.035315752029418945
+    },
+    {
+      "arm": "mutation_random",
+      "seed": 2,
+      "episode_id": "ep00",
+      "holdout_net_return": -0.0018184175420485893,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.03772306442260742
+    },
+    {
+      "arm": "mutation_random",
+      "seed": 2,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.05606389045715332
+    },
+    {
+      "arm": "mutation_random",
+      "seed": 2,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.017959341534061313,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.036049842834472656
+    },
+    {
+      "arm": "mutation_random",
+      "seed": 2,
+      "episode_id": "ep03",
+      "holdout_net_return": 0.012195149701219599,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.0358128547668457
+    },
+    {
+      "arm": "mutation_random",
+      "seed": 3,
+      "episode_id": "ep00",
+      "holdout_net_return": -0.0018184175420485893,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.036244869232177734
+    },
+    {
+      "arm": "mutation_random",
+      "seed": 3,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.05536484718322754
+    },
+    {
+      "arm": "mutation_random",
+      "seed": 3,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.017959341534061313,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.03718090057373047
+    },
+    {
+      "arm": "mutation_random",
+      "seed": 3,
+      "episode_id": "ep03",
+      "holdout_net_return": 0.012195149701219599,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.03707480430603027
+    },
+    {
+      "arm": "mutation_random",
+      "seed": 4,
+      "episode_id": "ep00",
+      "holdout_net_return": -0.0018184175420485893,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.03594708442687988
+    },
+    {
+      "arm": "mutation_random",
+      "seed": 4,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.05333399772644043
+    },
+    {
+      "arm": "mutation_random",
+      "seed": 4,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.017959341534061313,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.03579378128051758
+    },
+    {
+      "arm": "mutation_random",
+      "seed": 4,
+      "episode_id": "ep03",
+      "holdout_net_return": 0.012195149701219599,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.03924894332885742
+    },
+    {
+      "arm": "mutation_random",
+      "seed": 5,
+      "episode_id": "ep00",
+      "holdout_net_return": -0.0018184175420485893,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.038346052169799805
+    },
+    {
+      "arm": "mutation_random",
+      "seed": 5,
+      "episode_id": "ep01",
+      "holdout_net_return": 0.15619633352546702,
+      "status": "ok",
+      "n_candidates": 10,
+      "tool_calls": 0,
+      "wall_time_s": 0.0538020133972168
+    },
+    {
+      "arm": "mutation_random",
+      "seed": 5,
+      "episode_id": "ep02",
+      "holdout_net_return": 0.051242327958000544,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.03789210319519043
+    },
+    {
+      "arm": "mutation_random",
+      "seed": 5,
+      "episode_id": "ep03",
+      "holdout_net_return": 0.012195149701219599,
+      "status": "ok",
+      "n_candidates": 5,
+      "tool_calls": 0,
+      "wall_time_s": 0.040126800537109375
+    }
+  ],
+  "summary": {
+    "fixed": {
+      "n_graded": 20,
+      "mean_holdout_net_return": -0.09939146287941267,
+      "stdev_holdout_net_return": 0.04462125483930503,
+      "mean_wall_time_s": 0.0009381890296936036
+    },
+    "random_search": {
+      "n_graded": 20,
+      "mean_holdout_net_return": 0.038017176347586,
+      "stdev_holdout_net_return": 0.07354375685371957,
+      "mean_wall_time_s": 0.006129825115203857
+    },
+    "grid_search": {
+      "n_graded": 20,
+      "mean_holdout_net_return": 0.03364693292659124,
+      "stdev_holdout_net_return": 0.07574579461865893,
+      "mean_wall_time_s": 0.007511913776397705
+    },
+    "frozen_agent": {
+      "n_graded": 20,
+      "mean_holdout_net_return": 0.0477972511258718,
+      "stdev_holdout_net_return": 0.06362821633955609,
+      "mean_wall_time_s": 0.087543785572052
+    },
+    "mutation_evidence": {
+      "n_graded": 20,
+      "mean_holdout_net_return": 0.0477972511258718,
+      "stdev_holdout_net_return": 0.06362821633955609,
+      "mean_wall_time_s": 0.042089664936065675
+    },
+    "mutation_random": {
+      "n_graded": 20,
+      "mean_holdout_net_return": 0.0477972511258718,
+      "stdev_holdout_net_return": 0.06362821633955609,
+      "mean_wall_time_s": 0.04132552146911621
+    }
+  },
+  "command": "python scripts/oos_headline_benchmark.py"
+}

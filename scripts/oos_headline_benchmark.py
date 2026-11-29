@@ -126,15 +126,80 @@ def _summarize(rows: list[dict]) -> dict:
     return summary
 
 
-def _render_md(report: dict) -> str:
+def _render_svg(summary: dict) -> str:
+    arms = sorted(summary.keys())
+    values = [float(summary[a]["mean_holdout_net_return"] or 0.0) for a in arms]
+    width, height = 720, 320
+    margin_l, margin_b = 120, 48
+    plot_w = width - margin_l - 24
+    plot_h = height - margin_b - 24
+    vmin = min(values + [0.0])
+    vmax = max(values + [0.0])
+    span = vmax - vmin or 1.0
+    bar_w = max(18, plot_w // max(len(arms), 1) - 12)
+    parts = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
+        f'viewBox="0 0 {width} {height}">',
+        '<rect width="100%" height="100%" fill="#f8fafc"/>',
+        '<text x="360" y="24" text-anchor="middle" font-family="system-ui,sans-serif" '
+        'font-size="14" fill="#0f172a">Mean sealed holdout net return by arm (fixture)</text>',
+    ]
+    zero_y = 24 + plot_h - int(((0.0 - vmin) / span) * plot_h)
+    parts.append(
+        f'<line x1="{margin_l}" y1="{zero_y}" x2="{width - 24}" y2="{zero_y}" '
+        'stroke="#94a3b8" stroke-width="1"/>'
+    )
+    for i, (arm, val) in enumerate(zip(arms, values)):
+        x = margin_l + i * (plot_w // len(arms)) + 8
+        bar_h = int(abs(val) / span * plot_h)
+        base_y = zero_y
+        if val >= 0:
+            y = base_y - bar_h
+            fill = "#0ea5e9"
+        else:
+            y = base_y
+            fill = "#f97316"
+        parts.append(f'<rect x="{x}" y="{y}" width="{bar_w}" height="{max(bar_h, 1)}" fill="{fill}"/>')
+        parts.append(
+            f'<text x="{x + bar_w // 2}" y="{height - 16}" text-anchor="middle" '
+            f'font-family="system-ui,sans-serif" font-size="10" fill="#334155">{arm}</text>'
+        )
+    parts.append("</svg>")
+    return "\n".join(parts)
+
+
+def _render_md(report: dict, *, svg_rel: str | None) -> str:
+    seeds = ", ".join(str(s) for s in report["seeds"])
     lines = [
         "# Out-of-sample headline benchmark (fixture)",
         "",
         "Synthetic chronological episodes with sealed holdout grading. "
         "Arms share proposal/backtest budgets via the existing `search_arms` implementations "
-        "(offline `FallbackPlanner`, zero API cost).",
+        "(offline `FallbackPlanner`, zero API cost). Tracks [AgentQuant #42](https://github.com/OnePunchMonk/AgentQuant/issues/42).",
         "",
-        f"Reproduce: `{report['command']}`. Evidence tier: `{report['evidence_tier']}`.",
+        f"Reproduce: `{report['command']}` (requires `pip install -e` AgentQuant). "
+        f"Evidence tier: `{report['evidence_tier']}`. Raw rows: [results/oos_headline_benchmark.json](../results/oos_headline_benchmark.json).",
+        "",
+        "## Run configuration",
+        "",
+        "| Setting | Value |",
+        "| --- | --- |",
+        f"| Seeds | {seeds} |",
+        f"| Episodes per seed | {report['n_episodes']} |",
+        f"| OHLCV seed | {report['ohlcv_seed']} |",
+        f"| Transaction cost (bps) | {report['cost_bps']} |",
+        f"| Model API cost (USD) | {report['api_cost_usd']:.2f} |",
+        f"| Graded cells per arm | {report['n_episodes']} × {len(report['seeds'])} = "
+        f"{report['n_episodes'] * len(report['seeds'])} |",
+        "",
+    ]
+    if svg_rel:
+        lines += [
+            f"![Mean holdout return by arm]({svg_rel})",
+            "",
+        ]
+    lines += [
+        "## Results",
         "",
         "| Arm | Graded cells | Mean holdout net return | Stdev | Mean wall time (s) |",
         "| --- | ---: | ---: | ---: | ---: |",
@@ -149,7 +214,9 @@ def _render_md(report: dict) -> str:
         "",
         "Interpretation: this table is a **wiring and fairness check**, not evidence that "
         "adaptive search beats frozen controls on real markets. A credible tie here is expected "
-        "offline because the `FallbackPlanner` ignores prompt mutations (#42 / #28 notes).",
+        "offline because the `FallbackPlanner` ignores prompt mutations ([#31](https://github.com/OnePunchMonk/AgentQuant/issues/31)). "
+        "A historical walk-forward run with a live proposal model is preregistered in "
+        "[HISTORICAL_OOS_HEADLINE.md](HISTORICAL_OOS_HEADLINE.md) and is not part of this fixture.",
         "",
     ]
     return "\n".join(lines)
@@ -162,6 +229,11 @@ def main() -> int:
     parser.add_argument("--episodes", type=int, default=4)
     parser.add_argument("--json-out", type=Path, default=ROOT / "results" / "oos_headline_benchmark.json")
     parser.add_argument("--md-out", type=Path, default=ROOT / "docs" / "OUT_OF_SAMPLE_HEADLINE.md")
+    parser.add_argument(
+        "--svg-out",
+        type=Path,
+        default=ROOT / "docs" / "images" / "oos_headline_fixture.svg",
+    )
     args = parser.parse_args()
 
     ohlcv, episodes, cost_bps = _episodes(args.ohlcv_seed, n_episodes=args.episodes)
@@ -172,14 +244,21 @@ def main() -> int:
         "seeds": list(args.seeds),
         "n_episodes": len(episodes),
         "cost_bps": cost_bps,
+        "api_cost_usd": 0.0,
         "rows": rows,
         "summary": _summarize(rows),
         "command": "python scripts/oos_headline_benchmark.py",
     }
     args.json_out.parent.mkdir(parents=True, exist_ok=True)
     args.md_out.parent.mkdir(parents=True, exist_ok=True)
+    args.svg_out.parent.mkdir(parents=True, exist_ok=True)
     args.json_out.write_text(json.dumps(report, indent=2), encoding="utf-8")
-    args.md_out.write_text(_render_md(report), encoding="utf-8")
+    args.svg_out.write_text(_render_svg(report["summary"]), encoding="utf-8")
+    try:
+        svg_rel = str(args.svg_out.relative_to(args.md_out.parent))
+    except ValueError:
+        svg_rel = None
+    args.md_out.write_text(_render_md(report, svg_rel=svg_rel), encoding="utf-8")
     def _label(path: Path) -> str:
         try:
             return str(path.relative_to(ROOT))
@@ -188,6 +267,7 @@ def main() -> int:
 
     print(f"Wrote {_label(args.json_out)}")
     print(f"Wrote {_label(args.md_out)}")
+    print(f"Wrote {_label(args.svg_out)}")
     return 0
 
 
