@@ -2,7 +2,7 @@
 
 **Closed:** 2026-11-29. This file is the archival checklist for what shipped on #48.
 
-**Open stretch work:** **[#55 — STRETCH ISSUE](https://github.com/OnePunchMonk/AgentQuant/issues/55)** (calendar, GPU autoresearch, sandbox, ledger-only reflect, adoption).
+**Open stretch work:** **[#55 — STRETCH ISSUE](https://github.com/OnePunchMonk/AgentQuant/issues/55)** (calendar, GPU autoresearch, sandbox, ledger-only reflect, adoption). See also [OPEN_ISSUES_STATUS.md](OPEN_ISSUES_STATUS.md).
 
 Legend: ✅ done (repro artifact or test) · 🔶 partial · ⬜ blocked (time, GPU, spend, or scope)
 
