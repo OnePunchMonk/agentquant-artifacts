@@ -1,38 +1,18 @@
-# Hypothesis Agent Technique Benchmark
+# Hypothesis agent technique benchmark
 
-Status: **offline fixture plus public historical mode**. The four proposal methods are literature-keyword, HyDE-style, analytical rules, and a simple ensemble. Both use the `HypothesisRequest` / `SyntheticHypothesis` contract and feed the existing cutoff-aware `HydeRetrievalTool`.
+Offline fixture over the dated literature corpus and synthetic OHLCV. This measures **candidate ranking on train/holdout splits**, not trading claims.
 
-## Run
+Evidence tier: `fixture_demo`. Reproduce: `python scripts/benchmark_hypothesis_techniques.py`.
 
-```bash
-python scripts/benchmark_hypothesis_techniques.py --seed 29
-python scripts/benchmark_hypothesis_techniques.py --output results/hypothesis_techniques_fixture.json
-pytest tests/test_hypothesis_agent.py -q
-```
+## Summary by method
 
-Historical mode fetches adjusted daily SPY closes from Yahoo Finance for pinned dates. It can instead read a public CSV with `Date` and `Adj Close` (or `Close`) columns:
+| Method | Avg holdout Sharpe | Avg gen. gap | Avg discovery rate | Avg wall time (s) |
+| --- | ---: | ---: | ---: | ---: |
+| literature | -0.21511018311081892 | -0.32014999439927455 | 1.0 | 0.0097 |
+| hyde | -0.7827118604240401 | 0.1134636995349132 | 1.0 | 0.0044 |
+| analytical | -0.19824501881366993 | -0.01518248669388228 | 0.0 | 0.0046 |
+| ensemble | -0.3178345151127853 | 0.3028082079675099 | 0.33333333333333337 | 0.0046 |
 
-```bash
-python scripts/benchmark_hypothesis_techniques.py --mode historical --symbol SPY --output results/hypothesis_techniques_spy.json
-python scripts/benchmark_hypothesis_techniques.py --mode historical --csv /path/to/spy.csv --candidate-budget 4 --cost-bps 5
-```
+## Winner per regime (holdout Sharpe)
 
-Render a per-regime comparison from the checked-in historical result:
-
-```bash
-python benchmarks/render_hypothesis_comparison.py
-```
-
-This writes [`HYPOTHESIS_AGENT_COMPARISON.md`](HYPOTHESIS_AGENT_COMPARISON.md). The report derives rankings and macro summaries directly from the result JSON, records its price hash, and states the limits of the comparison. Pass `--input` and `--output` to render another compatible historical result.
-
-The historical mode evaluates each candidate's momentum, mean-reversion, or volatility signal from its proposed parameters. Signals are lagged one bar; turnover incurs 5 bps per unit position change by default. Every fixed date window is split chronologically: first 60% for training and final 40% as holdout. Eight calendar windows and exact inclusive boundaries are embedded in the JSON output. Candidate count is capped at the same requested budget per technique. Output records train and holdout metrics, split dates, observation counts, price source, date span, and cost assumptions. The dates are pinned in source rather than inferred from holdout returns.
-
-If Yahoo Finance is unavailable or a window lacks sufficient rows, the historical run stops with an error. It never substitutes fixture data. CSV `Close` inputs may be unadjusted; the provenance identifies the selected column, so use `Adj Close` when available.
-
-Fixture mode covers six named synthetic regimes and a default budget of four candidates. It reports fixture Sharpe mean, fixture Sharpe gap, novelty rate versus fixture evidence, false-positive rate (candidate fixture Sharpe <= 0), method cost units, and cumulative learning curves.
-
-## Evidence and interpretation
-
-The default fixture mode generates synthetic, deterministic return series and evidence records. Its metrics validate reproducibility and metric plumbing only. The `fixture_sharpe_*` names and `data_label` fields distinguish those numbers from the optional historical mode. Cost units are relative bookkeeping units, not dollars or API invoices.
-
-The literature method is an offline adapter over timestamped fixture evidence, not a literature search client. In historical mode it uses a fixed, predeclared parameter catalog rather than purported literature findings. The HyDE method emits a hypothetical description, analytical uses transparent regime rules, and ensemble aggregates those proposals. Historical backtests are descriptive public-data evidence: the static parameter catalog, fixed date windows, and many tested candidate variants limit any generalization. The historical mode does not claim prospective performance or control for survivorship, publication, or data-vendor revisions. It also does not yet measure real model-generated HyDE ideas or a learned technique selector. Do not infer a winning technique when candidate sets overlap.
+- **LowVol-Bull**: `analytical`
