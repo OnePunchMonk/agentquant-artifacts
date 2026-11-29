@@ -18,34 +18,38 @@ import uuid
 from pathlib import Path
 from typing import List, Optional
 
-ROOT = Path(__file__).resolve().parents[1]
-if str(ROOT) not in sys.path:
-    sys.path.insert(0, str(ROOT))
+ARTIFACTS_ROOT = Path(__file__).resolve().parents[1]
 
-from src.agent.episode_bundle import (  # noqa: E402
-    DEFAULT_BUNDLE_DIR,
-    DatasetIdentity,
-    EpisodeBundle,
-    capture_software_identity,
-)
-from src.agent.episode_splits import DEFAULT_COST_BPS, build_episodes, synthetic_ohlcv
-from src.agent.harness_config import harness_v1_base, resolve_effective_config
-from src.agent.policy_eval import build_canonical_memory, episode_order_of, make_p2_eval_fn
-from src.agent.policy_mutation import FinalHoldoutGuard, run_bounded_self_improvement
-from src.agent.research_memo import build_research_memo
-from src.agent.run_manifest import hash_ohlcv
-from src.agent.search_arms import (
-    derive_structured_failure,
-    filter_visible_memory,
-    run_frozen_agent_arm,
-)
-from src.utils.paths import RUNS_DIR
+try:
+    from src.agent.episode_bundle import (
+        DEFAULT_BUNDLE_DIR,
+        DatasetIdentity,
+        EpisodeBundle,
+        capture_software_identity,
+    )
+    from src.agent.episode_splits import DEFAULT_COST_BPS, build_episodes, synthetic_ohlcv
+    from src.agent.harness_config import harness_v1_base, resolve_effective_config
+    from src.agent.policy_eval import build_canonical_memory, episode_order_of, make_p2_eval_fn
+    from src.agent.policy_mutation import FinalHoldoutGuard, run_bounded_self_improvement
+    from src.agent.research_memo import build_research_memo
+    from src.agent.run_manifest import hash_ohlcv
+    from src.agent.search_arms import (
+        derive_structured_failure,
+        filter_visible_memory,
+        run_frozen_agent_arm,
+    )
+    from src.utils.paths import RUNS_DIR
+except ImportError as exc:
+    raise SystemExit(
+        "AgentQuant is not importable. Install it first, e.g. "
+        "pip install -e /path/to/AgentQuant"
+    ) from exc
 
 DEFAULT_MEMO_DIR = RUNS_DIR / "research_memos"
 
 
 def _rerun_command(argv: List[str]) -> str:
-    rel = Path(__file__).relative_to(ROOT)
+    rel = Path(__file__).relative_to(ARTIFACTS_ROOT)
     return " ".join(["python", str(rel), *argv])
 
 

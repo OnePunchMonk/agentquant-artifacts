@@ -12,8 +12,8 @@ import json
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-FIXTURE = ROOT / "tests" / "fixtures" / "test_urls.json"
+ARTIFACTS_ROOT = Path(__file__).resolve().parents[1]
+FIXTURE = ARTIFACTS_ROOT / "tests" / "fixtures" / "test_urls.json"
 RESULT_KEYS = {"url", "title", "text", "authors", "published_date", "relevance_score", "error"}
 
 
@@ -52,12 +52,16 @@ def main(argv: list[str] | None = None) -> int:
             if not entry.get("url"):
                 print(f"FAIL: entry missing url: {entry!r}")
                 failures += 1
-        print(f"Fixture OK: {len(entries)} URLs listed in {FIXTURE.relative_to(ROOT)}")
+        print(f"Fixture OK: {len(entries)} URLs listed in {FIXTURE.relative_to(ARTIFACTS_ROOT)}")
         print("Dry run only. Re-run with --live to verify fetch_and_extract_content against the network.")
         return 1 if failures else 0
 
-    sys.path.insert(0, str(ROOT))
-    from src.agent.tools.content_extraction import fetch_and_extract_content
+    try:
+        from src.agent.tools.content_extraction import fetch_and_extract_content
+    except ImportError as exc:
+        raise SystemExit(
+            "AgentQuant is not importable. Install it first: pip install -e /path/to/AgentQuant"
+        ) from exc
 
     for entry in entries:
         url = entry["url"]

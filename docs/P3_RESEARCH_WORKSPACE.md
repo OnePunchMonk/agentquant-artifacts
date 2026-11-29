@@ -9,6 +9,10 @@ One command runs a **bounded self-improvement episode** on synthetic data and wr
 | Self-contained HTML | `.agentquant/research_memos/<run_id>.html` |
 | Structured JSON | `.agentquant/research_memos/<run_id>_memo.json` |
 
+## Prerequisite
+
+From this repo (agentquant-artifacts), with AgentQuant installed: `pip install -e /path/to/AgentQuant`.
+
 ## Run a full episode
 
 ```bash

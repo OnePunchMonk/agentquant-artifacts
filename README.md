@@ -20,9 +20,10 @@ The current offline walk-forward and mutation fixtures do not establish that dia
 | `tests/` | Tests for the dashboard code in `app/`. |
 | `app/` | The Streamlit dashboard, moved from `src/app` (see `app/README.md`). |
 | `experimental/` | Experiment-only modules moved out of `src/agent` (communication codecs, compact tool protocol, tool and proposal refinement, benchmark sidecar, evolution regularizer). Imported as `experimental.*`. |
-| `benchmarks/` | Benchmark, harness-evolution and export scripts (moved from AgentQuant `scripts/`). Run against an installed `agentquant`; outputs go to `results/`. |
+| `scripts/` | Issue-linked runners (memo export, fixture benchmarks, URL verify). Requires `pip install -e` AgentQuant — see `scripts/README.md`. |
+| `benchmarks/` | Harness evolution, fair-search, engineering benches. Same install rule; outputs go to `results/`. |
 | `results/` | Benchmark outputs. |
 | `harnesskit_spec/` | The harnesskit spec (`harness.yaml`, system prompt) for the AgentQuant harness. |
 
 Files were copied from AgentQuant at commit `da6dccc`; their earlier history is in that repo's log.
-Some docs mention paths like `src/...` or `scripts/...`; those live in the AgentQuant repo.
+Library code lives in AgentQuant (`src/...`). Runners and docs in this repo call the installed package.
