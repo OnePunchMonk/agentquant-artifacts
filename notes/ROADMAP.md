@@ -278,6 +278,18 @@ Make the agent smarter and more autonomous.
 
 ---
 
+## Issue #48 — gate validation (active epic)
+
+Authoritative checklist and evidence report (not closed): [docs/ISSUE_48_STATUS.md](../docs/ISSUE_48_STATUS.md) · [docs/GATE_EVIDENCE_REPORT.md](../docs/GATE_EVIDENCE_REPORT.md).
+
+**Done or measured:** DSR, paired bootstrap gate, 1k-null false-promotion study, power table, ledger integrity tests, prospective grading utilities, dry-run workflow, cut-date leakage starter, M6 evidence doc.
+
+**Blocked:** GPU autoresearch audit, 60 live prospective grades, container code-search, full `PointInTimeView`/Peek, ledger authority on `reflect_node`.
+
+Performance claims in the **main README** must not cite prospective results until M3 calendar requirements are met.
+
+---
+
 ## 💭 **How to Contribute**
 
 See something exciting? Here's how to move it forward:
@@ -307,6 +319,6 @@ If you want maximum impact with limited time:
 
 ---
 
-**Last updated:** 2026-08-28  
-**Status:** Ideas stage (awaiting prioritization & issue creation)  
+**Last updated:** 2026-11-29  
+**Status:** Ideas stage + #48 gate epic tracked in `docs/ISSUE_48_STATUS.md`  
 **Feedback:** Open a comment or PR to update this roadmap
