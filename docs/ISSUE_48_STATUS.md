@@ -1,8 +1,8 @@
-# Issue [#48](https://github.com/OnePunchMonk/AgentQuant/issues/48) status
+# Issue [#48](https://github.com/OnePunchMonk/AgentQuant/issues/48) status — **CLOSED** (code-complete)
 
-Living checklist for the gate follow-up epic. **Last updated:** 2026-11-29.
+**Closed:** 2026-11-29. This file is the archival checklist for what shipped on #48.
 
-**Calendar, GPU, sandbox, and adoption work** lives in **[#55 — STRETCH ISSUE](https://github.com/OnePunchMonk/AgentQuant/issues/55)**. Keep #48 for code-complete gate/leakage/prospective wiring; do not block #48 on #55 prerequisites.
+**Open stretch work:** **[#55 — STRETCH ISSUE](https://github.com/OnePunchMonk/AgentQuant/issues/55)** (calendar, GPU autoresearch, sandbox, ledger-only reflect, adoption).
 
 Legend: ✅ done (repro artifact or test) · 🔶 partial · ⬜ blocked (time, GPU, spend, or scope)
 
